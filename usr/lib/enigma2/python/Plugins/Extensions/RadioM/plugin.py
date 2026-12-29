@@ -1173,7 +1173,7 @@ class RadioMAbout(Screen):
         self['donate'] = Label(
             _('Do you like RadioM? Offer a coffee to the developer!'))
         self['keys_hint'] = Label(
-            _('Keys 1-6: Top, Favourites, Recent, Near you, Genres, Search  \u00b7  0: this screen'))
+            _('Keys 1-6: Top, Favourites, Recent, Near you, Genres, Search  ·  0: this screen'))
         self['scan'] = Label(_('Scan the code with your phone camera'))
         self['thanks'] = Label('\u2665  ' + _('Thank you!'))
         self['qr1_label'] = Label('PayPal')

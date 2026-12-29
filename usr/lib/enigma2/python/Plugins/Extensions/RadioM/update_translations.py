@@ -457,6 +457,12 @@ def auto_translate_po_file(po_file, target_lang):
             continue
 
         translated = translate_text(msgid, target_lang)
+        if translated and translated.strip():
+            # Same leading/trailing blanks and newlines as the msgid.
+            text = msgid.strip()
+            start = msgid.index(text)
+            translated = msgid[:start] + translated.strip() + \
+                msgid[start + len(text):]
         if translated and translated != msgid:
             lines = _replace_po_field(lines, "msgstr", translated)
             translated_count += 1
@@ -498,8 +504,9 @@ def clean_strings(strings):
     for value in strings:
         if not value:
             continue
-        value = value.strip()
-        if not value or value in seen:
+        # Keep leading/trailing blanks and newlines: gettext looks up the exact
+        # string used in the source, a stripped one is never found.
+        if not value.strip() or value in seen:
             continue
         if value in {
             "{0}",
@@ -660,6 +667,38 @@ else:
     print("Using default languages: {}".format(", ".join(STANDARD_LANGUAGES)))
 
 
+def repair_po_file(po_file):
+    """Repair the two known defects that stop msgmerge and msgfmt."""
+    try:
+        with open(po_file, "r", encoding="utf-8") as f:
+            original = f.read()
+    except Exception as exc:
+        print("ERROR reading {}: {}".format(po_file, exc))
+        return False
+
+    # msginit writes the charset of the build machine (often ASCII).
+    content = re.sub(
+        r"charset=(?:US-ASCII|ASCII|CHARSET)\b", "charset=UTF-8",
+        original, count=1)
+
+    # A multiline msgid that lost its first line (msgid "").
+    lines = []
+    previous = ""
+    for line in content.split("\n"):
+        if line.startswith('"') and not previous.startswith(
+                ('"', "msgid", "msgstr", "msgctxt")):
+            lines.append('msgid ""')
+        lines.append(line)
+        previous = line
+    content = "\n".join(lines)
+
+    if content != original:
+        with open(po_file, "w", encoding="utf-8") as f:
+            f.write(content)
+        print("Repaired: {}".format(po_file))
+    return True
+
+
 def fix_po_file(po_file):
     """
     Validate a PO file without rewriting its contents.
@@ -746,6 +785,7 @@ def update_po_files():
 
         if exists(po_file):
             print("Updating: {}".format(lang_code))
+            repair_po_file(po_file)
             cmd = [
                 "msgmerge",
                 "--update",
@@ -798,6 +838,7 @@ def update_po_files():
                 if not create_template_po_file(po_file, lang_code):
                     continue
 
+        repair_po_file(po_file)
         auto_translate_po_file(po_file, lang_code)
 
 

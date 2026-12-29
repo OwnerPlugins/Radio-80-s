@@ -1,9 +1,12 @@
-# Translations template for PROJECT.
-# Copyright (C) 2026 ORGANIZATION
-# This file is distributed under the same license as the PROJECT project.
-# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
-#
-#, fuzzy
+# RadioM translations
+# Copyright (C) 2025 Lululla Team
+# This file is distributed under the same license as the package.
+msgid ""
+msgstr ""
+"Project-Id-Version: RadioM\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
 
 msgid "%d listening"
 msgstr ""
@@ -87,6 +90,9 @@ msgid "Downloading RadioM %s from GitHub..."
 msgstr ""
 
 msgid "Downloading station list..."
+msgstr ""
+
+msgid "Execution progress\n\n"
 msgstr ""
 
 msgid "Exit"
@@ -236,7 +242,16 @@ msgstr ""
 msgid "RECENTLY PLAYED"
 msgstr ""
 
+msgid "RadioM %s\n\n%s"
+msgstr ""
+
+msgid "RadioM %s has been installed.\n\nRestart the GUI now to use it?"
+msgstr ""
+
 msgid "RadioM %s installed"
+msgstr ""
+
+msgid "RadioM %s is available on GitHub.\n\n%s\n\nInstall it now?"
 msgstr ""
 
 msgid "RadioM menu"
@@ -266,7 +281,7 @@ msgstr ""
 msgid "Search"
 msgstr ""
 
-msgid "Search: \\"
+msgid "Search: \"%s\""
 msgstr ""
 
 msgid "Search: station, artist, genre, city..."
@@ -323,6 +338,9 @@ msgstr ""
 msgid "Update failed"
 msgstr ""
 
+msgid "Update failed:\n%s"
+msgstr ""
+
 msgid "Update mode"
 msgstr ""
 
@@ -352,3 +370,4 @@ msgstr ""
 
 msgid "▶ Playing"
 msgstr ""
+
