@@ -6,7 +6,7 @@
     </widget>
 
     <!-- info -->
-    <ePixmap position="40,93" size="733,560" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/RadioM/skin/hd/panel_about.png" alphatest="blend" zPosition="0" />
+    <ePixmap position="40,93" size="733,560" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/RadioM/skin/hd/panel_about_733x560_radiomabout_flat.png" alphatest="off" zPosition="0" />
     <widget name="version" position="73,113" size="667,43" font="Regular;33" foregroundColor="#ffffff" backgroundColor="#0c041c" transparent="1" halign="left" valign="center" zPosition="2" />
     <widget name="latest" position="73,160" size="667,27" font="Regular;19" foregroundColor="#38dcff" backgroundColor="#0c041c" transparent="1" halign="left" valign="center" zPosition="2" />
     <eLabel position="73,200" size="667,1" backgroundColor="#4d2a6e" zPosition="2" />
@@ -18,10 +18,10 @@
     <widget name="keys_hint" position="73,600" size="667,27" font="Regular;16" foregroundColor="#8f7bb0" backgroundColor="#0c041c" transparent="1" halign="left" valign="center" zPosition="2" />
 
     <!-- donations -->
-    <ePixmap position="800,93" size="440,560" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/RadioM/skin/hd/panel_qr.png" alphatest="blend" zPosition="0" />
+    <ePixmap position="800,93" size="440,560" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/RadioM/skin/hd/panel_qr_440x560_radiomabout_flat.png" alphatest="off" zPosition="0" />
     <widget name="donate" position="820,110" size="400,73" font="Regular;21" foregroundColor="#ffffff" backgroundColor="#0c041c" transparent="1" halign="center" valign="center" zPosition="2" />
-    <ePixmap position="820,200" size="193,193" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/RadioM/skin/hd/qr_paypal.png" alphatest="blend" zPosition="2" />
-    <ePixmap position="1027,200" size="193,193" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/RadioM/skin/hd/qr_kofi.png" alphatest="blend" zPosition="2" />
+    <ePixmap position="820,200" size="193,193" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/RadioM/skin/hd/qr_paypal_opaque.png" alphatest="off" zPosition="2" />
+    <ePixmap position="1027,200" size="193,193" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/RadioM/skin/hd/qr_kofi_opaque.png" alphatest="off" zPosition="2" />
     <widget name="qr1_label" position="820,400" size="193,29" font="Regular;21" foregroundColor="#38dcff" backgroundColor="#0c041c" transparent="1" halign="center" valign="center" zPosition="2" />
     <widget name="qr2_label" position="1027,400" size="193,29" font="Regular;21" foregroundColor="#ff4fb0" backgroundColor="#0c041c" transparent="1" halign="center" valign="center" zPosition="2" />
     <eLabel text="paypal.me/belfagor2005" position="820,431" size="193,23" font="Regular;15" foregroundColor="#a993cc" backgroundColor="#0c041c" transparent="1" halign="center" valign="center" zPosition="2" />

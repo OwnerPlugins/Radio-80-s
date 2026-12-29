@@ -1,7 +1,7 @@
 <screen name="RadioMMain" position="0,0" size="1920,1080" title="RadioM" backgroundColor="#00000000" flags="wfNoBorder">
     <ePixmap position="0,0" size="1920,1080" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/RadioM/skin/fhd/bg_main.jpg" zPosition="-3" />
     <!-- header -->
-    <ePixmap position="50,22" size="560,110" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/RadioM/skin/fhd/title.png" alphatest="blend" zPosition="1" />
+    <ePixmap position="50,22" size="560,110" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/RadioM/skin/fhd/title_560x110_radiommain_flat.png" alphatest="off" zPosition="1" />
     <widget name="nowplaying" position="660,46" size="760,50" font="Regular;32" foregroundColor="#38dcff" backgroundColor="#0c041c" transparent="1" halign="center" valign="center" zPosition="2" />
     <widget source="global.CurrentTime" render="Label" position="1500,30" size="360,60" font="Regular;50" foregroundColor="#ffffff" backgroundColor="#0c041c" transparent="1" halign="right" valign="center" zPosition="2">
         <convert type="ClockToText">Default</convert>
@@ -11,8 +11,8 @@
     </widget>
 
     <!-- left: selected station -->
-    <ePixmap position="60,140" size="560,840" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/RadioM/skin/fhd/panel_left.png" alphatest="blend" zPosition="0" />
-    <ePixmap position="110,160" size="460,460" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/RadioM/skin/fhd/logo_shadow.png" alphatest="blend" zPosition="1" />
+    <ePixmap position="60,140" size="560,840" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/RadioM/skin/fhd/panel_left_560x840_radiommain_flat.png" alphatest="off" zPosition="0" />
+    <ePixmap position="110,160" size="460,460" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/RadioM/skin/fhd/logo_shadow_460x460_radiommain_flat.png" alphatest="off" zPosition="1" />
     <widget name="logo" position="140,190" size="400,400" zPosition="2" alphatest="blend" transparent="1" />
     <widget name="st_name" position="90,630" size="500,56" font="Regular;42" foregroundColor="#ffffff" backgroundColor="#0c041c" transparent="1" halign="center" valign="center" zPosition="2" />
     <widget name="st_genres" position="90,688" size="500,38" font="Regular;28" foregroundColor="#ff4fb0" backgroundColor="#0c041c" transparent="1" halign="center" valign="center" zPosition="2" />
@@ -22,7 +22,7 @@
     <widget name="st_listeners" position="90,926" size="500,40" font="Regular;30" foregroundColor="#ffc844" backgroundColor="#0c041c" transparent="1" halign="center" valign="center" zPosition="2" />
 
     <!-- right: station list -->
-    <ePixmap position="660,140" size="1180,840" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/RadioM/skin/fhd/panel_right.png" alphatest="blend" zPosition="0" />
+    <ePixmap position="660,140" size="1180,840" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/RadioM/skin/fhd/panel_right_1180x840_radiommain_flat.png" alphatest="off" zPosition="0" />
     <widget name="tab_top" position="700,150" size="120,48" font="Regular;29" foregroundColor="#b8a3dc" backgroundColor="#0c041c" transparent="1" halign="left" valign="center" zPosition="2" />
     <widget name="tab_fav" position="825,150" size="220,48" font="Regular;29" foregroundColor="#b8a3dc" backgroundColor="#0c041c" transparent="1" halign="left" valign="center" zPosition="2" />
     <widget name="tab_recent" position="1050,150" size="171,48" font="Regular;29" foregroundColor="#b8a3dc" backgroundColor="#0c041c" transparent="1" halign="left" valign="center" zPosition="2" />

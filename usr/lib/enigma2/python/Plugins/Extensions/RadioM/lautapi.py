@@ -670,10 +670,12 @@ def normalise_jpeg(path):
 
 
 def make_backdrop(cover):
-    """Small blurred + darkened 16:9 copy of the cover, upscaled by ePicLoad."""
+    """Small blurred + darkened 16:9 copy of the cover, upscaled by ePicLoad.
+    The vignette and the shadow of the cover are blended in here: the skin has one opaque
+    background instead of two big semi-transparent PNGs."""
     try:
         from PIL import Image, ImageFilter, ImageEnhance
-        target = cover.rsplit('.', 1)[0] + '_bg.jpg'
+        target = cover.rsplit('.', 1)[0] + '_bg2.jpg'
         if exists(target):
             return target
         with Image.open(cover) as img:
@@ -682,10 +684,16 @@ def make_backdrop(cover):
             crop_h = int(w * 9 / 16.0)
             top = max(0, (h - crop_h) // 2)
             img = img.crop((0, top, w, min(h, top + crop_h))
-                           ).resize((320, 180))
-            img = img.filter(ImageFilter.GaussianBlur(9))
+                           ).resize((480, 270))
+            img = img.filter(ImageFilter.GaussianBlur(13))
             img = ImageEnhance.Brightness(img).enhance(0.42)
-            img.save(target, 'JPEG', quality=85)
+            for name, box in ((
+                    'vignette.png', (0, 0, 480, 270)), ('cover_shadow.png', (20, 50, 160, 160))):
+                with Image.open(join(
+                        os.path.dirname(os.path.abspath(__file__)), 'skin', 'hd', name)) as shade:
+                    shade = shade.convert('RGBA').resize(box[2:])
+                img.paste(shade, box[:2], shade)
+            img.save(target, 'JPEG', quality=88)
         return target
     except Exception as e:
         print('[RadioM] backdrop error: %s' % e)

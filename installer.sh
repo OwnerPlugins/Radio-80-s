@@ -1,7 +1,7 @@
 #!/bin/bash
 
-version='1.6'
-changelog='\nNew synthwave skin, sections like laut.fm, online search, genres, near you, covers, sleep timer, faster list, GitHub updates'
+version='1.7'
+changelog='Fixed flickering on OpenPLi: opaque backgrounds already in the right size'
 
 TMPPATH=/tmp/Radio-80-s-install
 FILEPATH=/tmp/Radio-80-s-main.tar.gz
