@@ -44,7 +44,7 @@ msgid "Back"
 msgstr ""
 
 msgid "Cancel"
-msgstr "Stornieren"
+msgstr "Abbrechen"
 
 msgid "Cancel execution?"
 msgstr "Ausführung abbrechen?"
@@ -97,7 +97,7 @@ msgid ""
 msgstr ""
 
 msgid "Exit"
-msgstr "Ausfahrt"
+msgstr "Beenden"
 
 msgid "Favourite"
 msgstr ""

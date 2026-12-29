@@ -97,7 +97,7 @@ msgid ""
 msgstr ""
 
 msgid "Exit"
-msgstr "Sortie"
+msgstr "Quitter"
 
 msgid "Favourite"
 msgstr ""
@@ -285,7 +285,7 @@ msgid "Removed from favourites"
 msgstr ""
 
 msgid "Restart"
-msgstr "Redémarrage"
+msgstr "Redémarrer"
 
 msgid "Scan the code with your phone camera"
 msgstr ""
