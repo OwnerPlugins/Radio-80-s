@@ -1,5 +1,6 @@
 Package: enigma2-plugin-extensions-radiom
-Version: 1.6
+Version: 1.7
+Recommends: python3-pillow
 Section: extra
 Priority: optional
 Architecture: all

@@ -1,6 +1,5 @@
 <screen name="RadioMPlayer" position="0,0" size="1280,720" title="RadioM" backgroundColor="#00000000" flags="wfNoBorder">
     <widget name="backdrop" position="0,0" size="1280,720" zPosition="-3" transparent="0" />
-    <ePixmap position="0,0" size="1280,720" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/RadioM/skin/hd/vignette.png" alphatest="blend" zPosition="-2" />
 
     <!-- top bar: station -->
     <widget name="stlogo" position="53,33" size="67,67" zPosition="2" alphatest="blend" transparent="1" />
@@ -12,7 +11,6 @@
     <widget name="state" position="840,72" size="400,27" font="Regular;19" foregroundColor="#38dcff" backgroundColor="#0c041c" transparent="1" halign="right" valign="center" zPosition="2" />
 
     <!-- cover -->
-    <ePixmap position="53,133" size="427,427" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/RadioM/skin/hd/cover_shadow.png" alphatest="blend" zPosition="0" />
     <widget name="cover" position="80,160" size="373,373" zPosition="2" alphatest="blend" transparent="1" />
 
     <!-- song -->

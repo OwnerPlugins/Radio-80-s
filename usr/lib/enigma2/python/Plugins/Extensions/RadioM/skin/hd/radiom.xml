@@ -11,8 +11,8 @@
     </widget>
 
     <!-- left: selected station -->
-    <ePixmap position="40,93" size="373,560" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/RadioM/skin/hd/panel_left.png" alphatest="blend" zPosition="0" />
-    <ePixmap position="73,107" size="307,307" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/RadioM/skin/hd/logo_shadow.png" alphatest="blend" zPosition="1" />
+    <ePixmap position="40,93" size="373,560" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/RadioM/skin/hd/panel_left_373x560_radiommain_flat.png" alphatest="off" zPosition="0" />
+    <ePixmap position="73,107" size="307,307" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/RadioM/skin/hd/logo_shadow_307x307_radiommain_flat.png" alphatest="off" zPosition="1" />
     <widget name="logo" position="93,127" size="267,267" zPosition="2" alphatest="blend" transparent="1" />
     <widget name="st_name" position="60,420" size="333,37" font="Regular;28" foregroundColor="#ffffff" backgroundColor="#0c041c" transparent="1" halign="center" valign="center" zPosition="2" />
     <widget name="st_genres" position="60,459" size="333,25" font="Regular;19" foregroundColor="#ff4fb0" backgroundColor="#0c041c" transparent="1" halign="center" valign="center" zPosition="2" />
@@ -22,7 +22,7 @@
     <widget name="st_listeners" position="60,617" size="333,27" font="Regular;20" foregroundColor="#ffc844" backgroundColor="#0c041c" transparent="1" halign="center" valign="center" zPosition="2" />
 
     <!-- right: station list -->
-    <ePixmap position="440,93" size="787,560" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/RadioM/skin/hd/panel_right.png" alphatest="blend" zPosition="0" />
+    <ePixmap position="440,93" size="787,560" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/RadioM/skin/hd/panel_right_787x560_radiommain_flat.png" alphatest="off" zPosition="0" />
     <widget name="tab_top" position="467,100" size="80,32" font="Regular;19" foregroundColor="#b8a3dc" backgroundColor="#0c041c" transparent="1" halign="left" valign="center" zPosition="2" />
     <widget name="tab_fav" position="550,100" size="147,32" font="Regular;19" foregroundColor="#b8a3dc" backgroundColor="#0c041c" transparent="1" halign="left" valign="center" zPosition="2" />
     <widget name="tab_recent" position="700,100" size="114,32" font="Regular;19" foregroundColor="#b8a3dc" backgroundColor="#0c041c" transparent="1" halign="left" valign="center" zPosition="2" />
