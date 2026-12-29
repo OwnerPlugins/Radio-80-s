@@ -687,8 +687,8 @@ def make_backdrop(cover):
                            ).resize((480, 270))
             img = img.filter(ImageFilter.GaussianBlur(13))
             img = ImageEnhance.Brightness(img).enhance(0.42)
-            for name, box in ((
-                    'vignette.png', (0, 0, 480, 270)), ('cover_shadow.png', (20, 50, 160, 160))):
+            for name, box in (('vignette.png', (0, 0, 480, 270)),
+                              ('cover_shadow.png', (20, 50, 160, 160))):
                 with Image.open(join(
                         os.path.dirname(os.path.abspath(__file__)), 'skin', 'hd', name)) as shade:
                     shade = shade.convert('RGBA').resize(box[2:])
