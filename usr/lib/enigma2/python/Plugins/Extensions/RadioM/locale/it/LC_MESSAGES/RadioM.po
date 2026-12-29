@@ -44,7 +44,7 @@ msgid "Back"
 msgstr "Indietro"
 
 msgid "Cancel"
-msgstr "Cancellare"
+msgstr "Annulla"
 
 msgid "Cancel execution?"
 msgstr "Annullare l'esecuzione?"
@@ -65,7 +65,7 @@ msgid "Coming up: %s"
 msgstr "In arrivo: %s"
 
 msgid "Console"
-msgstr "Consolle"
+msgstr "Console"
 
 msgid "Cover art: iTunes Search API"
 msgstr "Copertine: iTunes Search API"
@@ -298,7 +298,7 @@ msgid "Removed from favourites"
 msgstr "Tolta dai preferiti"
 
 msgid "Restart"
-msgstr "Ricomincia"
+msgstr "Riavvia"
 
 msgid "Scan the code with your phone camera"
 msgstr "Inquadra il codice con la fotocamera del telefono"
@@ -399,6 +399,3 @@ msgstr "■ Fermo"
 
 msgid "▶ Playing"
 msgstr "▶ In riproduzione"
-
-#~ msgid "Search: \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\"%s\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\""
-#~ msgstr "Ricerca: \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\"%s\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\""
