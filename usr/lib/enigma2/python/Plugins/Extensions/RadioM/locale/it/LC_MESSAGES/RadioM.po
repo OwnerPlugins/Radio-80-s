@@ -7,48 +7,254 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
+msgid "%d listening"
+msgstr "%d in ascolto"
+
+msgid "%d listening now"
+msgstr "%d in ascolto ora"
+
+msgid "%d minutes"
+msgstr "%d minuti"
+
+msgid "%d stations in the list"
+msgstr "%d stazioni nell'elenco"
+
+msgid "About"
+msgstr "Info"
+
+msgid "About RadioM"
+msgstr "Informazioni su RadioM"
+
+msgid "About, updates and donations"
+msgstr "Info, aggiornamenti e donazioni"
+
+msgid "Added to favourites"
+msgstr "Aggiunta ai preferiti"
+
+msgid "All genres"
+msgstr "Tutti i generi"
+
 msgid "Ask before installing"
 msgstr "Chiedi prima di installare"
 
-msgid "Install automatically"
-msgstr "Installa automaticamente"
+msgid "Automatic updates: %s"
+msgstr "Aggiornamenti automatici: %s"
 
-msgid "Never check"
-msgstr "Non controllare mai"
+msgid "Back"
+msgstr "Indietro"
 
-msgid "Top"
-msgstr "Top"
+msgid "Cancel"
+msgstr "Cancellare"
 
-msgid "Favourites"
-msgstr "Preferiti"
+msgid "Cancel execution?"
+msgstr "Annullare l'esecuzione?"
 
-msgid "Recent"
-msgstr "Recenti"
+msgid "Changelog"
+msgstr "Novità"
 
-msgid "Near you"
-msgstr "Vicino a te"
+msgid "Check update"
+msgstr "Controlla aggiornamenti"
 
-msgid "Genres"
-msgstr "Generi"
+msgid "Checking GitHub..."
+msgstr "Controllo GitHub..."
 
-msgid "Search"
-msgstr "Cerca"
+msgid "Close"
+msgstr "Chiudi"
 
-msgid "listeners"
-msgstr "ascoltatori"
+msgid "Coming up: %s"
+msgstr "In arrivo: %s"
 
-msgid "Top genre on laut.fm"
-msgstr "Genere top su laut.fm"
+msgid "Console"
+msgstr "Consolle"
 
-msgid "stations"
-msgstr "stazioni"
+msgid "Cover art: iTunes Search API"
+msgstr "Copertine: iTunes Search API"
+
+msgid "Created by Lululla"
+msgstr "Creato da Lululla"
+
+msgid "Custom stream"
+msgstr "Stream personale"
+
+msgid "DJ"
+msgstr "DJ"
+
+msgid "Description"
+msgstr "Descrizione"
+
+msgid "Do you like RadioM? Offer a coffee to the developer!"
+msgstr "Ti piace RadioM? Offri un caffè allo sviluppatore!"
 
 msgid "Downloading RadioM %s from GitHub..."
 msgstr "Scarico RadioM %s da GitHub..."
 
-msgid "RadioM %s installed"
-msgstr "RadioM %s installato"
+msgid "Downloading station list..."
+msgstr "Scarico l'elenco delle stazioni..."
 
+msgid ""
+"Execution progress\n"
+"\n"
+msgstr ""
+"Avanzamento esecuzione\n"
+"\n"
+
+msgid "Exit"
+msgstr "Esci"
+
+msgid "Favourite"
+msgstr "Preferito"
+
+msgid "Favourites"
+msgstr "Preferiti"
+
+msgid "Finding your position..."
+msgstr "Cerco la tua posizione..."
+
+msgid "Format"
+msgstr "Formato"
+
+msgid "Genre"
+msgstr "Genere"
+
+msgid "Genre: %s"
+msgstr "Genere: %s"
+
+msgid "Genres"
+msgstr "Generi"
+
+msgid "GitHub not reachable"
+msgstr "GitHub non raggiungibile"
+
+msgid "Hide/Show"
+msgstr "Nascondi/Mostra"
+
+msgid "Install %s"
+msgstr "Installa %s"
+
+msgid "Install automatically"
+msgstr "Installa automaticamente"
+
+msgid "Install update %s"
+msgstr "Installa l'aggiornamento %s"
+
+msgid "Keys 1-6: Top, Favourites, Recent, Near you, Genres, Search  ·  0: this screen"
+msgstr "Tasti 1-6: Top, Preferiti, Recenti, Vicino a te, Generi, Cerca  ·  0: questa schermata"
+
+msgid "License: GNU GPL v2"
+msgstr "Licenza: GNU GPL v2"
+
+msgid "Listeners now"
+msgstr "Ascoltatori ora"
+
+msgid "Live stream"
+msgstr "Diretta"
+
+msgid "Loading more stations from laut.fm..."
+msgstr "Carico altre stazioni da laut.fm..."
+
+msgid "Loading stations..."
+msgstr "Caricamento stazioni..."
+
+msgid "Loading stations... %d"
+msgstr "Caricamento stazioni... %d"
+
+msgid "Local playlists"
+msgstr "Playlist locali"
+
+msgid "Location"
+msgstr "Località"
+
+msgid "Menu"
+msgstr "Menu"
+
+msgid "NOW PLAYING"
+msgstr "IN ONDA"
+
+msgid "Near %s"
+msgstr "Vicino a %s"
+
+msgid "Near you"
+msgstr "Vicino a te"
+
+msgid "Network error (%s). Details in %s"
+msgstr "Errore di rete (%s). Dettagli in %s"
+
+msgid "Never check"
+msgstr "Non controllare mai"
+
+msgid "New version %s available%s: press GREEN"
+msgstr "Nuova versione %s disponibile%s: premi VERDE"
+
+msgid "Next section"
+msgstr "Sezione succ."
+
+msgid "No .txt playlist in %s"
+msgstr "Nessuna playlist .txt in %s"
+
+msgid "No favourites yet: press YELLOW on a station"
+msgstr "Nessun preferito: premi GIALLO su una stazione"
+
+msgid "No stations (%s). Details in %s"
+msgstr "Nessuna stazione (%s). Dettagli in %s"
+
+msgid "No stations with a position near you"
+msgstr "Nessuna stazione con posizione vicino a te"
+
+msgid "Nothing found"
+msgstr "Nessun risultato"
+
+msgid "Nothing played yet"
+msgstr "Non hai ancora ascoltato nulla"
+
+msgid "Off"
+msgstr "Disattivato"
+
+msgid "Online search not available, local results only"
+msgstr "Ricerca online non disponibile, solo risultati locali"
+
+msgid "Open"
+msgstr "Apri"
+
+msgid "Page"
+msgstr "Pagina"
+
+msgid "Play"
+msgstr "Ascolta"
+
+msgid "Playback error"
+msgstr "Errore di riproduzione"
+
+msgid "Player: %s"
+msgstr "Player: %s"
+
+msgid "Playlist: %s"
+msgstr "Playlist: %s"
+
+msgid "Position not available"
+msgstr "Posizione non disponibile"
+
+msgid "Press OK to search stations, artists, genres, cities"
+msgstr "Premi OK per cercare stazioni, artisti, generi, città"
+
+msgid "Press OK to see all the stations of this genre, also the ones not in the top list."
+msgstr "Premi OK per vedere tutte le stazioni di questo genere, anche quelle fuori dall'elenco top."
+
+msgid "Prev / next station"
+msgstr "Stazione prec. / succ."
+
+msgid "RECENTLY PLAYED"
+msgstr "ASCOLTATI DI RECENTE"
+
+msgid ""
+"RadioM %s\n"
+"\n"
+"%s"
+msgstr ""
+"RadioM %s\n"
+"\n"
+"%s"
+
+msgid ""
 "RadioM %s has been installed.\n"
 "\n"
 "Restart the GUI now to use it?"
@@ -57,195 +263,10 @@ msgstr ""
 "\n"
 "Riavviare ora l'interfaccia per usarlo?"
 
-msgid "Update failed"
-msgstr "Aggiornamento non riuscito"
+msgid "RadioM %s installed"
+msgstr "RadioM %s installato"
 
-"Update failed:\n"
-"%s"
-msgstr ""
-"Aggiornamento non riuscito:\n"
-"%s"
-
-msgid "Loading stations..."
-msgstr "Caricamento stazioni..."
-
-msgid "Exit"
-msgstr "Esci"
-
-msgid "Play"
-msgstr "Ascolta"
-
-msgid "Favourite"
-msgstr "Preferito"
-
-msgid "Next section"
-msgstr "Sezione succ."
-
-msgid "Menu"
-msgstr "Menu"
-
-msgid "About"
-msgstr "Info"
-
-msgid "Downloading station list..."
-msgstr "Scarico l'elenco delle stazioni..."
-
-msgid "Loading stations... %d"
-msgstr "Caricamento stazioni... %d"
-
-msgid "No stations (%s). Details in %s"
-msgstr "Nessuna stazione (%s). Dettagli in %s"
-
-msgid "Network error (%s). Details in %s"
-msgstr "Errore di rete (%s). Dettagli in %s"
-
-msgid "e.g. %s"
-msgstr "es. %s"
-
-msgid "Genre: %s"
-msgstr "Genere: %s"
-
-msgid "Search: \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\"%s\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\""
-msgstr "Ricerca: \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\"%s\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\""
-
-msgid "Playlist: %s"
-msgstr "Playlist: %s"
-
-msgid "Nothing found"
-msgstr "Nessun risultato"
-
-msgid "Your favourites"
-msgstr "I tuoi preferiti"
-
-msgid "No favourites yet: press YELLOW on a station"
-msgstr "Nessun preferito: premi GIALLO su una stazione"
-
-msgid "Recently played stations"
-msgstr "Stazioni ascoltate di recente"
-
-msgid "Nothing played yet"
-msgstr "Non hai ancora ascoltato nulla"
-
-msgid "Near %s"
-msgstr "Vicino a %s"
-
-msgid "Stations near you"
-msgstr "Stazioni vicino a te"
-
-msgid "Finding your position..."
-msgstr "Cerco la tua posizione..."
-
-msgid "No stations with a position near you"
-msgstr "Nessuna stazione con posizione vicino a te"
-
-msgid "All genres"
-msgstr "Tutti i generi"
-
-msgid "Press OK to search stations, artists, genres, cities"
-msgstr "Premi OK per cercare stazioni, artisti, generi, città"
-
-msgid "Top stations"
-msgstr "Stazioni top"
-
-msgid "Top genre"
-msgstr "Genere top"
-
-msgid "Genre"
-msgstr "Genere"
-
-msgid "%d stations in the list"
-msgstr "%d stazioni nell'elenco"
-
-"Press OK to see all the stations of this genre, also the ones not in the top"
-" list."
-msgstr ""
-"Premi OK per vedere tutte le stazioni di questo genere, anche quelle fuori "
-"dall'elenco top."
-
-msgid "Open"
-msgstr "Apri"
-
-msgid "%d listening now"
-msgstr "%d in ascolto ora"
-
-msgid "Custom stream"
-msgstr "Stream personale"
-
-msgid "Remove fav."
-msgstr "Togli preferito"
-
-msgid "Loading more stations from laut.fm..."
-msgstr "Carico altre stazioni da laut.fm..."
-
-msgid "Search: station, artist, genre, city..."
-msgstr "Cerca: stazione, artista, genere, città..."
-
-msgid "Searching on laut.fm..."
-msgstr "Ricerca su laut.fm..."
-
-msgid "Online search not available, local results only"
-msgstr "Ricerca online non disponibile, solo risultati locali"
-
-msgid "Position not available"
-msgstr "Posizione non disponibile"
-
-msgid "Added to favourites"
-msgstr "Aggiunta ai preferiti"
-
-msgid "Removed from favourites"
-msgstr "Tolta dai preferiti"
-
-msgid "Format"
-msgstr "Formato"
-
-msgid "Description"
-msgstr "Descrizione"
-
-msgid "Location"
-msgstr "Località"
-
-msgid "DJ"
-msgstr "DJ"
-
-msgid "Listeners now"
-msgstr "Ascoltatori ora"
-
-msgid "Page"
-msgstr "Pagina"
-
-msgid "Stream"
-msgstr "Stream"
-
-msgid "Local playlists"
-msgstr "Playlist locali"
-
-msgid "Update my position (Near you)"
-msgstr "Aggiorna la mia posizione (Vicino a te)"
-
-msgid "Player: %s"
-msgstr "Player: %s"
-
-msgid "Reload station list"
-msgstr "Ricarica l'elenco stazioni"
-
-msgid "About, updates and donations"
-msgstr "Info, aggiornamenti e donazioni"
-
-msgid "Stop playback"
-msgstr "Ferma la riproduzione"
-
-msgid "Install update %s"
-msgstr "Installa l'aggiornamento %s"
-
-msgid "RadioM menu"
-msgstr "Menu RadioM"
-
-msgid "No .txt playlist in %s"
-msgstr "Nessuna playlist .txt in %s"
-
-msgid "Update %s available: MENU to install"
-msgstr "Aggiornamento %s disponibile: MENU per installare"
-
+msgid ""
 "RadioM %s is available on GitHub.\n"
 "\n"
 "%s\n"
@@ -258,150 +279,126 @@ msgstr ""
 "\n"
 "Installarlo ora?"
 
-msgid "About RadioM"
-msgstr "Informazioni su RadioM"
+msgid "RadioM menu"
+msgstr "Menu RadioM"
 
-msgid "Version %s"
-msgstr "Versione %s"
+msgid "Recent"
+msgstr "Recenti"
 
-msgid "Created by Lululla"
-msgstr "Creato da Lululla"
+msgid "Recently played stations"
+msgstr "Stazioni ascoltate di recente"
 
-msgid "Stations and data: laut.fm (User Generated Radio)"
-msgstr "Stazioni e dati: laut.fm (User Generated Radio)"
+msgid "Reload station list"
+msgstr "Ricarica l'elenco stazioni"
 
-msgid "Cover art: iTunes Search API"
-msgstr "Copertine: iTunes Search API"
+msgid "Remove fav."
+msgstr "Togli preferito"
 
-msgid "License: GNU GPL v2"
-msgstr "Licenza: GNU GPL v2"
-
-"Thousands of web radios sorted by live listeners, favourites, online search,"
-" genres, stations near you, cover art, recently played songs and sleep "
-"timer."
-msgstr ""
-"Migliaia di web radio ordinate per ascoltatori in diretta, preferiti, "
-"ricerca online, generi, stazioni vicino a te, copertine, brani ascoltati di "
-"recente e sleep timer."
-
-msgid "Do you like RadioM? Offer a coffee to the developer!"
-msgstr "Ti piace RadioM? Offri un caffè allo sviluppatore!"
-
-"Keys 1-6: Top, Favourites, Recent, Near you, Genres, Search  ·  0: this "
-"screen"
-msgstr ""
-"Tasti 1-6: Top, Preferiti, Recenti, Vicino a te, Generi, Cerca  ·  0: questa"
-" schermata"
-
-msgid "Scan the code with your phone camera"
-msgstr "Inquadra il codice con la fotocamera del telefono"
-
-msgid "Thank you!"
-msgstr "Grazie!"
-
-msgid "Close"
-msgstr "Chiudi"
-
-msgid "Check update"
-msgstr "Controlla aggiornamenti"
-
-msgid "Update mode"
-msgstr "Modo aggiornamento"
-
-msgid "Changelog"
-msgstr "Novità"
-
-msgid "Automatic updates: %s"
-msgstr "Aggiornamenti automatici: %s"
-
-msgid "GitHub not reachable"
-msgstr "GitHub non raggiungibile"
-
-msgid "New version %s available%s: press GREEN"
-msgstr "Nuova versione %s disponibile%s: premi VERDE"
-
-msgid "Install %s"
-msgstr "Installa %s"
-
-msgid "Up to date: latest release is %s%s"
-msgstr "Aggiornato: l'ultima versione è la %s%s"
-
-msgid "Checking GitHub..."
-msgstr "Controllo GitHub..."
-
-"RadioM %s\n"
-"\n"
-"%s"
-msgstr ""
-"RadioM %s\n"
-"\n"
-"%s"
-
-msgid "NOW PLAYING"
-msgstr "IN ONDA"
-
-msgid "RECENTLY PLAYED"
-msgstr "ASCOLTATI DI RECENTE"
-
-msgid "Back"
-msgstr "Indietro"
-
-msgid "Stop"
-msgstr "Stop"
-
-msgid "Sleep timer"
-msgstr "Spegnimento"
-
-msgid "Prev / next station"
-msgstr "Stazione prec. / succ."
-
-msgid "Live stream"
-msgstr "Diretta"
-
-msgid "%d listening"
-msgstr "%d in ascolto"
-
-msgid "Playback error"
-msgstr "Errore di riproduzione"
-
-msgid "▶ Playing"
-msgstr "▶ In riproduzione"
-
-msgid "■ Stopped"
-msgstr "■ Fermo"
-
-msgid "sleep in %d min"
-msgstr "spegnimento tra %d min"
-
-msgid "Off"
-msgstr "Disattivato"
-
-msgid "%d minutes"
-msgstr "%d minuti"
-
-msgid "Coming up: %s"
-msgstr "In arrivo: %s"
-
-msgid "Thousands of web radios, favourites, covers"
-msgstr "Migliaia di web radio, preferiti, copertine"
-
-msgid "Cancel"
-msgstr "Cancellare"
-
-msgid "Hide/Show"
-msgstr "Nascondi/Mostra"
+msgid "Removed from favourites"
+msgstr "Tolta dai preferiti"
 
 msgid "Restart"
 msgstr "Ricomincia"
 
-msgid "Console"
-msgstr "Consolle"
+msgid "Scan the code with your phone camera"
+msgstr "Inquadra il codice con la fotocamera del telefono"
 
-"Execution progress\n"
-"\n"
+msgid "Search"
+msgstr "Cerca"
+
+msgid "Search: \"%s\""
+msgstr "Ricerca: \"%s\""
+
+msgid "Search: station, artist, genre, city..."
+msgstr "Cerca: stazione, artista, genere, città..."
+
+msgid "Searching on laut.fm..."
+msgstr "Ricerca su laut.fm..."
+
+msgid "Sleep timer"
+msgstr "Spegnimento"
+
+msgid "Stations and data: laut.fm (User Generated Radio)"
+msgstr "Stazioni e dati: laut.fm (User Generated Radio)"
+
+msgid "Stations near you"
+msgstr "Stazioni vicino a te"
+
+msgid "Stop"
+msgstr "Stop"
+
+msgid "Stop playback"
+msgstr "Ferma la riproduzione"
+
+msgid "Stream"
+msgstr "Stream"
+
+msgid "Thank you!"
+msgstr "Grazie!"
+
+msgid "Thousands of web radios sorted by live listeners, favourites, online search, genres, stations near you, cover art, recently played songs and sleep timer."
+msgstr "Migliaia di web radio ordinate per ascoltatori in diretta, preferiti, ricerca online, generi, stazioni vicino a te, copertine, brani ascoltati di recente e sleep timer."
+
+msgid "Thousands of web radios, favourites, covers"
+msgstr "Migliaia di web radio, preferiti, copertine"
+
+msgid "Top"
+msgstr "Top"
+
+msgid "Top genre"
+msgstr "Genere top"
+
+msgid "Top genre on laut.fm"
+msgstr "Genere top su laut.fm"
+
+msgid "Top stations"
+msgstr "Stazioni top"
+
+msgid "Up to date: latest release is %s%s"
+msgstr "Aggiornato: l'ultima versione è la %s%s"
+
+msgid "Update %s available: MENU to install"
+msgstr "Aggiornamento %s disponibile: MENU per installare"
+
+msgid "Update failed"
+msgstr "Aggiornamento non riuscito"
+
+msgid ""
+"Update failed:\n"
+"%s"
 msgstr ""
-"Avanzamento esecuzione\n"
-"\n"
+"Aggiornamento non riuscito:\n"
+"%s"
 
-msgid "Cancel execution?"
-msgstr "Annullare l'esecuzione?"
+msgid "Update mode"
+msgstr "Modo aggiornamento"
+
+msgid "Update my position (Near you)"
+msgstr "Aggiorna la mia posizione (Vicino a te)"
+
+msgid "Version %s"
+msgstr "Versione %s"
+
+msgid "Your favourites"
+msgstr "I tuoi preferiti"
+
+msgid "e.g. %s"
+msgstr "es. %s"
+
+msgid "listeners"
+msgstr "ascoltatori"
+
+msgid "sleep in %d min"
+msgstr "spegnimento tra %d min"
+
+msgid "stations"
+msgstr "stazioni"
+
+msgid "■ Stopped"
+msgstr "■ Fermo"
+
+msgid "▶ Playing"
+msgstr "▶ In riproduzione"
+
+#~ msgid "Search: \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\"%s\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\""
+#~ msgstr "Ricerca: \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\"%s\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\""
